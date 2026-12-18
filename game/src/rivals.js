@@ -1,0 +1,60 @@
+// The twelve rivals of the Ninth Tide campaign, weakest to strongest.
+// Each has a home faction, a splash faction, a personality the AI plays
+// with (aggro races your face, control trades and removes, balanced does
+// both), a life total that grows up the ladder, and two cards that join
+// your collection when you beat them.
+
+export const RIVALS = [
+  { name: 'Pip the Lamplighter', title: 'Keeper of the First Step', glyph: '☀',
+    faction: 'ember', splash: 'thorn', hp: 24, style: 'aggro',
+    quote: 'Mind the steps, friend. Mind my sparks more.',
+    unlocks: ['ember-spark', 'thorn-sprout'] },
+  { name: 'Maren Gull', title: 'Harbour Sentry-Captain', glyph: '⚓',
+    faction: 'tide', splash: 'star', hp: 26, style: 'control',
+    quote: 'Every boat pays the harbour. So will you.',
+    unlocks: ['tide-sentry', 'star-mote'] },
+  { name: 'Old Bramble', title: 'The Hedge That Walks', glyph: '⚘',
+    faction: 'thorn', splash: 'tide', hp: 27, style: 'balanced',
+    quote: 'Sit a while. The thorns will find you either way.',
+    unlocks: ['thorn-bee', 'tide-minnow'] },
+  { name: 'Sister Vesper', title: 'Acolyte of the Falling Star', glyph: '☄',
+    faction: 'star', splash: 'ember', hp: 28, style: 'balanced',
+    quote: 'I wished for a worthy opponent. The sky obliged.',
+    unlocks: ['star-acolyte', 'ember-lantern'] },
+  { name: 'Captain Rook', title: 'Pyre Captain of the Ninth Pier', glyph: '⚑',
+    faction: 'ember', splash: 'star', hp: 30, style: 'aggro',
+    quote: 'My crew burns first and asks the tide later.',
+    unlocks: ['ember-hound', 'star-dart'] },
+  { name: 'The Tide Oracle', title: 'She Who Reads the Bottles', glyph: '☾',
+    faction: 'tide', splash: 'thorn', hp: 30, style: 'control',
+    quote: 'Your defeat arrived by bottle last Tuesday.',
+    unlocks: ['tide-oracle', 'thorn-fox'] },
+  { name: 'Hedge Witch Yara', title: 'Brewer of the Green Court', glyph: '✿',
+    faction: 'thorn', splash: 'ember', hp: 31, style: 'balanced',
+    quote: 'A sip for courage, dear. A sting for the rest.',
+    unlocks: ['thorn-witch', 'ember-duelist'] },
+  { name: 'Eclipse Knight', title: 'The Shadow That Arrives First', glyph: '♞',
+    faction: 'star', splash: 'tide', hp: 32, style: 'control',
+    quote: 'Draw your lantern. I have already drawn mine.',
+    unlocks: ['star-knight', 'tide-serpent'] },
+  { name: 'Queen of Sparks', title: 'Sovereign of the Kiln Court', glyph: '♛',
+    faction: 'ember', splash: 'thorn', hp: 33, style: 'aggro',
+    quote: 'Bow, burn, or be billed for both.',
+    unlocks: ['ember-queen', 'thorn-stag'] },
+  { name: 'Admiral of Mists', title: 'Commander of the Lantern Fleet', glyph: '♓',
+    faction: 'tide', splash: 'star', hp: 34, style: 'balanced',
+    quote: 'My fleet is fog. My fog has teeth.',
+    unlocks: ['tide-admiral', 'star-bell'] },
+  { name: 'Queen of Brambles', title: 'The Green Court Ascendant', glyph: '♛',
+    faction: 'thorn', splash: 'star', hp: 36, style: 'control',
+    quote: 'The court overgrows all courts, in time.',
+    unlocks: ['thorn-queen', 'star-golem'] },
+  { name: 'Sovereign of the Ninth Tide', title: 'Keeper of the Last Lantern', glyph: '✦',
+    faction: 'star', splash: 'ember', hp: 40, style: 'balanced',
+    quote: 'Nine tides rose. Nine lanterns lit. One remains: yours to take.',
+    unlocks: ['star-sovereign', 'ember-phoenix'] },
+];
+
+export const PLAYER_HERO = {
+  name: 'You, the Lanternbearer', title: 'Challenger of the Ninth Tide', glyph: '♨', hp: 30,
+};
